@@ -7,23 +7,41 @@ The HandiRace Project is a mobile application and an arduino-based hardware that
 
 * [Arduino Mini 05](https://store.arduino.cc/usa/arduino-mini-05)
 
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/ArduinoMini.jpg)
+
 * [HC-05 Bluettoth ModuleHC-05 Bluettoth Module](https://www.amazon.com/HiLetgo-Wireless-Bluetooth-Transceiver-Arduino/dp/B071YJG8DR)
+
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/HC-05Bluetoothmodule.jpg)
 
 * [LED DEL](https://www.newark.com/multicomp-pro/mcl053md/led-red-t-1-3-4-5mm-15mcd-625nm/dp/14N9416?COM=ref_hackster)
 
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/LED.jpg)
+
 * [Resistor 220 ohm 220 Ohm Resistor](https://www.amazon.com/Projects-25EP512220R-220-Resistors-Pack/dp/B0185FJ6RY?ref_=fsclp_pl_dp_7)
+
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/220ohm.jpg)
 
 * [Resistor 220 ohm 18 Ohm Resistor](https://www.amazon.com/Projects-Resistors-Watt-Choose-Quantity/dp/B0777T7R4Y)
 
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/18ohm.jpg)
+
 * Resistance 220 ohm103 ceramic Capacitor
 
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/103Capacitor.jpg)
+
 * [Serial Adapter Module for Arduino Serial Adapter Module for Arduino](https://www.amazon.com/Qunqi-FT232RL-Serial-Adapter-Arduino/dp/B014Y1IMNM)
+
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/SerialAdapter.jpg)
 
 ## Hand tools and fabrication machines
 
 * Soldering iron Soldering iron
 
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/soldering.jpg)
+
 * 3d printing machine Ultimaker 2+
+
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/utlimaker2p.jpg)
 
 # Story
 
@@ -43,6 +61,8 @@ Download all the packages for use here:
 Download the 3D printing plan:
 
 # Schematics
+
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/Schem.PNG)
 
 The assembly consists of an Arduino MINI card, with a Bluetooth card which allows remote communication between the Hardware module and the phone, a 9V battery and two assemblies for the sensors. (on the diagram, one of the sensors is not connected so as not to make it more complex than necessary).
 
@@ -127,30 +147,34 @@ This assembly is composed of four main modules
 ### DEL module
 The DEL module is simple. On the positive leg of the DEL, it is necessary to add in series a resistance of 220 Ohms. Once the assembly is done, we connect the module to the Arduino board. The positive leg must be connected to PIN 9 of the Arduino board (following the code) and the second leg must be connected to the ground
 
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/DELModule.PNG)
 
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/DELAssembly.jpg)
 
 Here, I put the assembly in a sheath to avoid short circuit. And, for the sake of size, cables were taken from the PIN 5V and GND of the Arduino board
 
 ### Sensor module
 For the sensor assembly, pay close attention to the diagram. the two cables pass through a capacitor in parallel. One is divided into two, connected to PIN 2 on the arduino board, and the other will go through a series resistor which will be connected to GND. The second cable is connected to the PIN 5V.
  
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/cpateur.PNG)
 
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/SensorModule.jpg)
 
 The module have been put in a sheath to avoid short circuits once again. Indeed, I have my modules as "sandwiches" to save as much space as possible.
 
 ### Bluetooth module
 The bluetooth module only needs to be connected to the Arduino board. The VCC and GND PINs are connected by cables pulled from the Arduino board. The PIN RXD of the Bluetooth card must be linked to the PIN TX and the PIN TDX to the PIN RX.
 
-
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/BluetoothAssembly.jpg)
 
 The blue cables are used here to indicate that they are the communication cables.
 
 ### Battery wiring
 The battery wires get through a small whole in the module wall. The ground wire is directly connected to the Arduino ground. The VIN wire get trough a switch, and then, is wired to the 9V Arduino PIN.
 
-
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/battery_wiring.jpg)
 
 ### Sensor wiring
 The sensor use the sensor module previously made. The positive wire is soldered to a connector, and the same for the ground one.
 
-
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/sensor_wiring.jpg)
