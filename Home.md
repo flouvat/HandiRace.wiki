@@ -55,10 +55,12 @@ The Hardware comes down to a box that allows two analog connections, to connect 
 
 # Quick use
 ## Software
-Download all the packages for use here:
+Download all the packages for use here: https://github.com/flouvat/HandiRace/tree/master/Documentation/download/software.zip
+ 
+
 
 ## 3D Printing plan
-Download the 3D printing plan:
+Download the 3D printing plan: https://github.com/flouvat/HandiRace/tree/master/Documentation/download/HandiRace_Module_v8.stl
 
 # Schematics
 
