@@ -41,7 +41,7 @@ The HandiRace Project is a mobile application and an arduino-based hardware that
 
 * 3d printing machine Ultimaker 2+
 
-![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/utlimaker2p.jpg)
+![](https://github.com/flouvat/HandiRace/blob/master/Documentation/img/ultimaker2p.jpg)
 
 # Story
 
